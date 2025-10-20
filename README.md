@@ -170,4 +170,3 @@ James Bardin <j.bardin@gmail.com>
 root@serv1:/home/kshatyy/Terraform/terraform#
 
 `Исходя из первого коммита, создал функцию synchronizedWriters  Martin Atkins, 
-а последующие изменения вносил James Bardin`
